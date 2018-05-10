@@ -1,1 +1,0 @@
-[python study](https://github.com/jingzli/python/wiki/Home/python_study)
